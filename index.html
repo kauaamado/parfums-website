@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CK Parfums | A Verdadeira Essência Árabe</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-bottle-droplet" style="color: var(--primary-color);"></i> CK Parfums
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section with Explosion Effect -->
+        <section class="hero-section">
+            <div class="explosion-container">
+                <!-- Particles for explosion effect representing perfume ingredients (roses, woods, amber) -->
+                <!-- We will assign custom translate coordinates via inline CSS variables -->
+                <div class="particle" style="--tx: 250px; --ty: -300px; --rot: 45deg; animation-delay: 0s;">🌹</div>
+                <div class="particle" style="--tx: -300px; --ty: -150px; --rot: -30deg; animation-delay: 0.2s;">🪵</div>
+                <div class="particle" style="--tx: 100px; --ty: 300px; --rot: 90deg; animation-delay: 0.4s;">💧</div>
+                <div class="particle" style="--tx: -200px; --ty: 250px; --rot: -60deg; animation-delay: 0.1s;">🍂</div>
+                <div class="particle" style="--tx: 350px; --ty: -100px; --rot: 120deg; animation-delay: 0.5s;">🌸</div>
+                <div class="particle" style="--tx: -150px; --ty: -350px; --rot: 15deg; animation-delay: 0.3s;">🌺</div>
+                <div class="particle" style="--tx: 400px; --ty: 200px; --rot: 200deg; animation-delay: 0.6s;">🪵</div>
+                <div class="particle" style="--tx: -350px; --ty: 100px; --rot: -90deg; animation-delay: 0.2s;">🌹</div>
+                <div class="particle" style="--tx: 200px; --ty: -400px; --rot: 60deg; animation-delay: 0.7s;">💧</div>
+                <div class="particle" style="--tx: -400px; --ty: -200px; --rot: -120deg; animation-delay: 0.4s;">🍂</div>
+                <div class="particle" style="--tx: 50px; --ty: -250px; --rot: 30deg; animation-delay: 0.8s;">🌸</div>
+                <div class="particle" style="--tx: 0px; --ty: 350px; --rot: -15deg; animation-delay: 0.1s;">🪵</div>
+            </div>
+            
+            <div class="hero-content">
+                <div class="hero-badge">A Arte da Perfumaria</div>
+                <h1>CK Parfums</h1>
+                <p>Uma explosão sensorial inesquecível. Descubra as fragrâncias árabes mais luxuosas e raras do mundo, elaboradas com matérias-primas nobres.</p>
+                <a href="#produtos" class="btn-primary">Descubra as Coleções</a>
+            </div>
+        </section>
+
+        <!-- Destaques (Hands-off) -->
+        <section class="destaques">
+            <div class="section-header">
+                <h2>Linha Prestige: Destaques</h2>
+                <p>Nossas criações mais icônicas e desejadas.</p>
+            </div>
+            <div class="destaque-grid">
+                <div class="destaque-card">
+                    <img src="img/hands-off/club-de-nuit-intense-man.png" alt="Club de Nuit Intense Man">
+                    <div class="card-info">
+                        <h3>Club de Nuit Intense</h3>
+                        <p>Poderoso, Marcante, Imponente</p>
+                    </div>
+                </div>
+                <div class="destaque-card">
+                    <img src="img/hands-off/delila-pour-femme.png" alt="Delila Pour Femme">
+                    <div class="card-info">
+                        <h3>Delila Pour Femme</h3>
+                        <p>Feminilidade Absoluta, Rosa Turca</p>
+                    </div>
+                </div>
+                <div class="destaque-card">
+                    <img src="img/hands-off/fakhar-platinum.png" alt="Fakhar Platinum">
+                    <div class="card-info">
+                        <h3>Fakhar Platinum</h3>
+                        <p>Metálico, Elegante, Moderno</p>
+                    </div>
+                </div>
+                <div class="destaque-card">
+                    <img src="img/hands-off/the-kingdom-masculino.png" alt="The Kingdom Masculino">
+                    <div class="card-info">
+                        <h3>The Kingdom</h3>
+                        <p>Real, Majestoso, Oriental</p>
+                    </div>
+                </div>
+                <div class="destaque-card">
+                    <img src="img/hands-off/velvet-gold.png" alt="Velvet Gold">
+                    <div class="card-info">
+                        <h3>Velvet Gold</h3>
+                        <p>Sofisticação, Ouro Líquido, Âmbar</p>
+                    </div>
+                </div>
+                <div class="destaque-card">
+                    <img src="img/hands-off/viking-dubai.png" alt="Viking Dubai">
+                    <div class="card-info">
+                        <h3>Viking Dubai</h3>
+                        <p>Aventura, Oceanos, Audácia</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Produtos Carrossel (Hands-on) -->
+        <section class="produtos" id="produtos">
+            <div class="section-header">
+                <h2>Produtos: Catálogo Completo</h2>
+                <p>Deslize para ver todas as opções disponíveis em nosso portfólio.</p>
+            </div>
+            <div class="carrossel-container">
+                <div class="carrossel">
+                    <!-- Cards com hands-on-card class required by the prompt instructions -->
+                    <div class="produto-card hands-on-card">
+                        <img src="img/hands-on/9am-dive-hand.png" alt="9AM Dive">
+                        <h4>9AM Dive</h4>
+                    </div>
+                    <div class="produto-card hands-on-card">
+                        <img src="img/hands-on/al-noble-ameer-hand.png" alt="Al Noble Ameer">
+                        <h4>Al Noble Ameer</h4>
+                    </div>
+                    <div class="produto-card hands-on-card">
+                        <img src="img/hands-on/dalal-hand.png" alt="Dalal">
+                        <h4>Dalal</h4>
+                    </div>
+                    <div class="produto-card hands-on-card">
+                        <img src="img/hands-on/fakhar-black-hand.png" alt="Fakhar Black">
+                        <h4>Fakhar Black</h4>
+                    </div>
+                    <div class="produto-card hands-on-card">
+                        <img src="img/hands-on/khamrah-qahwa-hand.png" alt="Khamrah Qahwa">
+                        <h4>Khamrah Qahwa</h4>
+                    </div>
+                    <div class="produto-card hands-on-card">
+                        <img src="img/hands-on/liquid-brun-hand.png" alt="Liquid Brun">
+                        <h4>Liquid Brun</h4>
+                    </div>
+                    <div class="produto-card hands-on-card">
+                        <img src="img/hands-on/tharwah-gold-hand.png" alt="Tharwah Gold">
+                        <h4>Tharwah Gold</h4>
+                    </div>
+                    <div class="produto-card hands-on-card">
+                        <img src="img/hands-on/vulcan-feu-hand.png" alt="Vulcan Feu">
+                        <h4>Vulcan Feu</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fa-solid fa-bottle-droplet" style="color: var(--primary-color);"></i> CK Parfums
+            </div>
+            <p>&copy; 2026 CK Parfums. Todos os direitos reservados.</p>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
